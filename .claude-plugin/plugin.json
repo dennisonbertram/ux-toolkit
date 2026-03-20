@@ -1,0 +1,8 @@
+{
+  "name": "ux-toolkit",
+  "description": "UX testing toolkit for Claude Code — generate user journey stories, walk them through a real browser, and implement the issues found.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Dennison Bertram"
+  }
+}
